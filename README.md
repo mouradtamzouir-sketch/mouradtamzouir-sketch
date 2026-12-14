@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi there, I'm Mourad Tamzouir 👋
 
-<!--
-**mouradtamzouir-sketch/mouradtamzouir-sketch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+###  Full-Stack Developer | AI & Data Science Student
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science student interested in building web applications, exploring Artificial Intelligence, and working with Data Science.
+
+###  About Me
+
+- 🎓 Computer Science Student
+- 💻 Interested in Full-Stack Development
+- 🤖 Exploring Artificial Intelligence & Machine Learning
+- 🐍 Learning and building projects with Python
+- 📊 Interested in Data Science and Data Analysis
+- 🌱 Always learning and improving my skills
+
+###  Technical Skills
+
+**Programming Languages**
+- Python
+- Java
+- C / C++
+
+**Web Development**
+- HTML
+- CSS
+- JavaScript
+- React
+- Laravel
+
+**Database**
+- SQL
+
+**Areas of Interest**
+- Artificial Intelligence
+- Machine Learning
+- Data Science
+- Web Development
+
+###  Featured Projects
+
+
+###  Connect With Me
+
+- GitHub: [@mouradtamzouir-sketch](https://github.com/mouradtamzouir-sketch)
+
+---
+
+⭐ Thanks for visiting my profile!
