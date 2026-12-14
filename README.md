@@ -1,50 +1,113 @@
-# Hi there, I'm Mourad Tamzouir 👋
 
-###  Full-Stack Developer | AI & Data Science Student
+<div align="center">
 
-Welcome to my GitHub profile!
+# 👋 Hi, I'm Mourad Tamzouir
 
-I'm a Computer Science student interested in building web applications, exploring Artificial Intelligence, and working with Data Science.
+### 💻 Full-Stack Developer | 🤖 AI & Data Science Student
 
-###  About Me
+<p>
+  Passionate about building modern web applications,
+  exploring Artificial Intelligence, and transforming data into insights.
+</p>
 
-- 🎓 Computer Science Student
-- 💻 Interested in Full-Stack Development
-- 🤖 Exploring Artificial Intelligence & Machine Learning
-- 🐍 Learning and building projects with Python
-- 📊 Interested in Data Science and Data Analysis
-- 🌱 Always learning and improving my skills
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;AI+%26+Data+Science+Student;Python+Enthusiast;Always+Learning+New+Technologies" alt="Typing SVG" />
+</p>
 
-###  Technical Skills
+<p>
+  <img src="https://komarev.com/ghpvc/?username=mouradtamzouir-sketch&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views"/>
+</p>
 
-**Programming Languages**
-- Python
-- Java
-- C / C++
-
-**Web Development**
-- HTML
-- CSS
-- JavaScript
-- React
-- Laravel
-
-**Database**
-- SQL
-
-**Areas of Interest**
-- Artificial Intelligence
-- Machine Learning
-- Data Science
-- Web Development
-
-###  Featured Projects
-
-
-###  Connect With Me
-
-- GitHub: [@mouradtamzouir-sketch](https://github.com/mouradtamzouir-sketch)
+</div>
 
 ---
 
-⭐ Thanks for visiting my profile!
+## 🚀 About Me
+
+- 🎓 Computer Science Student.
+- 💻 Interested in Full-Stack Development.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 🐍 Working with Python and exploring Data Science.
+- 📊 Interested in Data Analysis and intelligent solutions.
+- 🌱 Always learning, building, and improving.
+
+---
+
+## 🛠️ Tech Stack
+
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,c,cpp" />
+</p>
+
+### Web Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,laravel" />
+</p>
+
+### Database & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" />
+</p>
+
+---
+
+## 💡 Featured Projects
+
+### 🎓 SmartStage
+An intelligent internship management platform designed to connect students and companies.
+
+### 📊 Customer Churn Prediction
+A Machine Learning project focused on analyzing customer data and predicting customer churn.
+
+---
+
+## 📚 Current Interests
+
+- Artificial Intelligence
+- Machine Learning
+- Data Science
+- Full-Stack Web Development
+- Python Development
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=mouradtamzouir-sketch&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mouradtamzouir-sketch&layout=compact&theme=tokyonight&hide_border=true" height="170" />
+
+</div>
+
+---
+
+## 🐍 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=mouradtamzouir-sketch&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/mouradtamzouir-sketch">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<div align="center">
+
+### ⭐ Thanks for visiting my profile!
+
+**Keep Learning | Keep Building | Keep Growing 🚀**
+
+</div>
