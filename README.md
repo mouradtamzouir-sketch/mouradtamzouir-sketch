@@ -1,74 +1,81 @@
-
-<div align="center">
-
 # 👋 Hi, I'm Mourad Tamzouir
 
-### 💻 Full-Stack Developer | 🤖 AI & Data Science Student
+### 🎓 AI & Data Science Student | 💻 Full-Stack Developer | 🌐 Networking Enthusiast
 
-<p>
-  Passionate about building modern web applications,
-  exploring Artificial Intelligence, and transforming data into insights.
-</p>
+I'm a Computer Science graduate in Specialized Technician training, currently pursuing studies in **Artificial Intelligence and Data Science** at EST Béni Mellal, Morocco.
 
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;AI+%26+Data+Science+Student;Python+Enthusiast;Always+Learning+New+Technologies" alt="Typing SVG" />
-</p>
-
-<p>
-  <img src="https://komarev.com/ghpvc/?username=mouradtamzouir-sketch&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views"/>
-</p>
-
-</div>
+I'm interested in Full-Stack Development, Computer Networks, System Administration, Artificial Intelligence and Data Science.
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-- 🎓 Computer Science Student.
-- 💻 Interested in Full-Stack Development.
+- 🎓 Specialized Technician in Computer Science (Bac+2).
+- 📚 Bachelor 2IADS Student at EST Béni Mellal.
+- 💻 Interested in Full-Stack Web Development.
+- 🌐 Good knowledge of Computer Networks and Operating Systems.
 - 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 🐍 Working with Python and exploring Data Science.
-- 📊 Interested in Data Analysis and intelligent solutions.
-- 🌱 Always learning, building, and improving.
+- 📊 Interested in Data Science, Big Data and Data Mining.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
-### Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,c,cpp" />
-</p>
+**Programming Languages**
 
-### Web Development
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,laravel" />
-</p>
+Python · Java · C · C++ · JavaScript
 
-### Database & Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" />
-</p>
+**Web Development**
+
+HTML · CSS · ReactJS · Laravel · PHP
+
+**🌐 Networks & Systems**
+
+Computer Networks · Network Administration · Operating Systems · System Administration
+
+**Databases**
+
+MySQL · SQL · Oracle
+
+**Tools & Methods**
+
+Git · GitHub · VS Code · UML · Merise · Scrum
 
 ---
 
-## 💡 Featured Projects
+## 📚 Academic Interests
+
+- Artificial Intelligence & Machine Learning
+- Deep Learning & Generative AI
+- Python for AI and Data Analysis
+- Big Data & Data Mining
+- Computer Networks & System Administration
+- IoT and AI Applications
+- AI Security & Blockchain
+
+---
+
+## 🚀 Featured Projects
 
 ### 🎓 SmartStage
-An intelligent internship management platform designed to connect students and companies.
+Full-Stack internship management application using React, NestJS, Prisma and MySQL.
 
 ### 📊 Customer Churn Prediction
-A Machine Learning project focused on analyzing customer data and predicting customer churn.
+Machine Learning project for customer data analysis and churn prediction using Python.
 
 ---
 
-## 📚 Current Interests
+## 📜 Certifications
 
-- Artificial Intelligence
-- Machine Learning
-- Data Science
-- Full-Stack Web Development
-- Python Development
+- Python Essentials 1 — Cisco Networking Academy.
+- Agile Methodology Certificate.
+
+---
+
+## 🌍 Languages
+
+- French — Good level
+- English — Intermediate level
 
 ---
 
@@ -76,19 +83,9 @@ A Machine Learning project focused on analyzing customer data and predicting cus
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=mouradtamzouir-sketch&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
+<img src="https://github-readme-stats.vercel.app/api?username=mouradtamzouir-sketch&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mouradtamzouir-sketch&layout=compact&theme=tokyonight&hide_border=true" height="170" />
-
-</div>
-
----
-
-## 🐍 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mouradtamzouir-sketch&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mouradtamzouir-sketch&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
 
 </div>
 
@@ -96,18 +93,12 @@ A Machine Learning project focused on analyzing customer data and predicting cus
 
 ## 🤝 Connect With Me
 
-<p align="center">
-  <a href="https://github.com/mouradtamzouir-sketch">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mouradtamzouir-sketch)
 
 ---
 
 <div align="center">
 
-### ⭐ Thanks for visiting my profile!
-
-**Keep Learning | Keep Building | Keep Growing 🚀**
+**Learning • Building • Connecting • Innovating 🚀**
 
 </div>
